@@ -1,0 +1,16 @@
+[project]
+name = "bark-zh"
+version = "0.1.0"
+description = "中文文字轉語音 (Bark TTS)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "suno-bark @ git+https://github.com/suno-ai/bark.git",
+    "soundfile",
+    "scipy",
+    "nltk",
+    "torchaudio",
+]
+
+[dependency-groups]
+dev = []
